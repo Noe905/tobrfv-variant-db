@@ -22,3 +22,4 @@ Noelia Viñolo Rivera — Ingeniera Agrícola | MSc Bioinformática
 ## Registro de avances
 
 - 2026-12-05: estructura inicial del repositorio y README.
+- Próximo paso: diseñar el esquema (samples, variants, calls) a partir de config/samples_master.tsv y la salida de annotate_variants.py
