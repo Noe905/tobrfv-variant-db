@@ -18,3 +18,7 @@ aplicado a datos genómicos reales.
 ## Autora
 
 Noelia Viñolo Rivera — Ingeniera Agrícola | MSc Bioinformática
+
+## Registro de avances
+
+- 2026-12-05: estructura inicial del repositorio y README.
