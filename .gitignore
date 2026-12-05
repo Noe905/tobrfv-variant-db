@@ -1,0 +1,17 @@
+# Bases de datos generadas
+*.db
+*.sqlite
+*.sqlite3
+
+# Datos pesados
+data/raw/
+*.vcf
+*.vcf.gz
+*.bam
+*.fastq.gz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
